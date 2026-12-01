@@ -6,6 +6,10 @@ Build-only entry for make.fun **"Make the best survival game"**
 Blind rounds: Round 1 cutoff 1 Dec 11:00 WIB, Round 2 17:00, Round 3 23:00.
 NOT submitted — see "Next steps" below.
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/DimasFrR/survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/DimasFrR/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 ## What it is
 
 An original top-down survival game, playable in a desktop browser from
@@ -111,6 +115,7 @@ browser.
 ## Next steps (parent)
 
 1. User creates the GitHub repo via web UI (as with GTA 6 / token radar)
-   and pushes this commit; add the make.fun README badges then.
+   and pushes this commit — done (repo created, make.fun README badges
+   added in this commit).
 2. Bundle transcripts (this session + the parent session + usage rows).
 3. `makefun check`, then submit — aim before the 11:00 WIB Round 1 cutoff.
